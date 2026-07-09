@@ -1,9 +1,7 @@
 <div align="center">
 
 # hey, i'm mayank
-
 backend • systems • infra
-
 building things that handle load, not just pass tests
 
 <img src="https://readme-typing-svg.herokuapp.com?color=7aa2f7&center=true&vCenter=true&lines=backend+systems+infra;go+developer;building+scalable+systems" />
@@ -41,21 +39,24 @@ tcp/ip • sockets • reverse proxies
 ## featured work
 
 ### toralizer
-
 routes linux traffic through tor using LD_PRELOAD
 low-level networking, syscalls, proxy chaining
 
 ---
 
-### aapda rakshak
+### hybrid encryption system
+AES + RSA hybrid encryption in C++, modeled after real-world secure systems — AES handles the data, RSA secures the key
+built with a friend for fun, deployed and tested on a cloud VPS
 
-offline disaster communication using esp32 and lora
-focused on reliability under constrained environments
+---
+
+### esp32 voice assistant
+custom firmware written for esp32 components, with a backend hosted on a VPS (Ubuntu VM) powered by the Groq API
+voice-driven interaction on constrained hardware
 
 ---
 
 ### go load balancer
-
 lightweight high-performance load balancer written in go
 
 features
@@ -68,18 +69,6 @@ features
 built to understand how real systems distribute traffic
 
 ---
-
-<br>
-
-## stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mayankdev-oss&theme=tokyonight" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankdev-oss&layout=compact&theme=tokyonight" height="160"/>
-</p>
 
 ## currently
 
@@ -99,7 +88,5 @@ mail:mayankjos08@gmail.com
 ---
 
 <div align="center">
-
 "trying to build systems that scale without breaking"
-
 </div>

@@ -1,6 +1,6 @@
-<img align="right" width="23%" src="assets/mayank.png" alt="Mayank in pixel art" />
+<img align="right" width="23%" src="assets/portrait.svg" alt="Mayank in pixel art" />
 
-# hey, i'm mayank
+### hey, i'm mayank
 
 I build **LLM apps and backends** in Go and Python. Two of my projects live entirely in the terminal, which probably tells you something about me.
 

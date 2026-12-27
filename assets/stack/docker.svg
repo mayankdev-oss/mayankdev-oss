@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Docker" width="94" height="32" viewBox="0 0 94 32">
+<title>Docker</title>
+<!-- Simple Icons · CC0 -->
+<path fill="#1465CC" d="M4 0H90v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H90v2H4zM2 2h2v2H2zM0 4h2v23H0zM90 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H90v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#FFFFFF" color="#FFFFFF"><g fill-rule="evenodd" transform="translate(11 6.0) scale(0.75000)"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></g>
+<text x="37" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" textLength="46" lengthAdjust="spacingAndGlyphs">DOCKER</text></g></svg>

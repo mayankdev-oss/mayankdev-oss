@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pinecone" width="94" height="32" viewBox="0 0 94 32">
+<title>Pinecone</title>
+<!-- Custom pixel glyph -->
+<path fill="#B4CDF9" d="M4 0H90v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H90v2H4zM2 2h2v2H2zM0 4h2v23H0zM90 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H90v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#10172B" color="#10172B"><g fill-rule="evenodd" transform="translate(8 7.0) scale(0.66667)"><path fill-rule="evenodd" d="M12 0l4 4-4 4-4-4zM6 6l4 4-4 4-4-4zM18 6l4 4-4 4-4-4zM12 12l4 4-4 4-4-4zM4 15l6 6-4 1-3-4zM20 15l1 3-3 4-4-1z"/></g>
+<text x="30" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.3" font-weight="700" textLength="56" lengthAdjust="spacingAndGlyphs">PINECONE</text></g></svg>

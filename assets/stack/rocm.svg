@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROCm" width="66" height="32" viewBox="0 0 66 32">
+<title>ROCm</title>
+<!-- Simple Icons · CC0 -->
+<path fill="#A73851" d="M4 0H62v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H62v2H4zM2 2h2v2H2zM0 4h2v23H0zM62 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H62v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#FFFFFF" color="#FFFFFF"><g fill-rule="evenodd" transform="translate(8 7.0) scale(0.66667)"><path d="M18.324 9.137l1.559 1.56h2.556v2.557L24 14.814V9.137zM2 9.52l-2 4.96h1.309l.37-.982H3.9l.408.982h1.338L3.432 9.52zm4.209 0v4.955h1.238v-3.092l1.338 1.562h.188l1.338-1.556v3.091h1.238V9.52H10.47l-1.592 1.845L7.287 9.52zm6.283 0v4.96h2.057c1.979 0 2.88-1.046 2.88-2.472 0-1.36-.937-2.488-2.747-2.488zm1.237.91h.792c1.17 0 1.63.711 1.63 1.57 0 .728-.372 1.572-1.616 1.572h-.806zm-10.985.273l.791 1.932H2.008zm17.137.307l-1.604 1.603v2.25h2.246l1.604-1.607h-2.246z"/></g>
+<text x="30" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.3" font-weight="700" textLength="28" lengthAdjust="spacingAndGlyphs">ROCM</text></g></svg>

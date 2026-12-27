@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sarvam" width="94" height="32" viewBox="0 0 94 32">
+<title>Sarvam</title>
+<!-- Custom pixel glyph -->
+<path fill="#FFAE81" d="M4 0H90v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H90v2H4zM2 2h2v2H2zM0 4h2v23H0zM90 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H90v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#10172B" color="#10172B"><g fill-rule="evenodd" transform="translate(11 6.0) scale(0.75000)"><path fill-rule="evenodd" d="M1 10h3v4H1zM6 6h3v12H6zM11 2h3v20h-3zM16 7h3v10h-3zM21 10h3v4h-3z"/></g>
+<text x="37" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" textLength="46" lengthAdjust="spacingAndGlyphs">SARVAM</text></g></svg>

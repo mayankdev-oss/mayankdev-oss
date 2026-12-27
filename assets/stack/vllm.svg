@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="vLLM" width="66" height="32" viewBox="0 0 66 32">
+<title>vLLM</title>
+<!-- Simple Icons · CC0 -->
+<path fill="#F2BD62" d="M4 0H62v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H62v2H4zM2 2h2v2H2zM0 4h2v23H0zM62 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H62v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#10172B" color="#10172B"><g fill-rule="evenodd" transform="translate(8 7.0) scale(0.66667)"><path d="m23.6 0-8.721 4.59L9.829 24h7.41zM9.83 24V5.142H.4Z"/></g>
+<text x="30" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.3" font-weight="700" textLength="28" lengthAdjust="spacingAndGlyphs">VLLM</text></g></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FastAPI" width="102" height="32" viewBox="0 0 102 32">
+<title>FastAPI</title>
+<!-- Simple Icons · CC0 -->
+<path fill="#00796F" d="M4 0H98v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H98v2H4zM2 2h2v2H2zM0 4h2v23H0zM98 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H98v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#FFFFFF" color="#FFFFFF"><g fill-rule="evenodd" transform="translate(11 6.0) scale(0.75000)"><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></g>
+<text x="37" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" textLength="54" lengthAdjust="spacingAndGlyphs">FASTAPI</text></g></svg>

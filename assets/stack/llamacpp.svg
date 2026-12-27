@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="llama.cpp" width="101" height="32" viewBox="0 0 101 32">
+<title>llama.cpp</title>
+<!-- Custom pixel glyph -->
+<path fill="#BAA8FC" d="M4 0H97v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H97v2H4zM2 2h2v2H2zM0 4h2v23H0zM97 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H97v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#10172B" color="#10172B"><g fill-rule="evenodd" transform="translate(8 7.0) scale(0.66667)"><path fill-rule="evenodd" d="M3 1h3v4h3V1h3v8h-2v4h9v-3h3v6h-2v7h-3v-5h-6v5H8v-5H5v-8H1V6h2ZM5 6v2h2V6Z"/></g>
+<text x="30" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.3" font-weight="700" textLength="63" lengthAdjust="spacingAndGlyphs">LLAMA.CPP</text></g></svg>

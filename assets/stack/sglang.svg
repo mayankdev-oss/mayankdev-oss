@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SGLang" width="80" height="32" viewBox="0 0 80 32">
+<title>SGLang</title>
+<!-- Custom pixel glyph -->
+<path fill="#6851B7" d="M4 0H76v2h2v2h2v24h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2Z"/>
+<path fill="#fff" opacity=".29" d="M4 0H76v2H4zM2 2h2v2H2zM0 4h2v23H0zM76 2h2v2h-2z"/>
+<path fill="#08152f" opacity=".26" d="M4 29H76v-2h2V4h2v24h-2v2h-2v2H4v-2H2v-3h2Z"/>
+<g fill="#FFFFFF" color="#FFFFFF"><g fill-rule="evenodd" transform="translate(8 7.0) scale(0.66667)"><path fill-rule="evenodd" d="M1 4h9v4H1zM14 4h9v4h-9zM6 10h12v4H6zM1 16h9v4H1zM14 16h9v4h-9z"/></g>
+<text x="30" y="19.6" font-family="Consolas, 'Liberation Mono', monospace" font-size="12.3" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">SGLANG</text></g></svg>

@@ -85,7 +85,7 @@ I’m curious about everything from training models to building agents, but I ke
 I’m into philosophy, geopolitics and music. If you’ve got a book that changed your mind or a song you’ve had on repeat, [send it my way](mailto:mayankjos08@gmail.com). Find me on Discord as `rural_u4ban`.
 
 <p align="center">
-  <img src="assets/sword-cat.webp" width="324" alt="A kitten with a sword stands guard as a much bigger armored cat comes into view." /><br />
+  <img src="assets/terminal-cat.svg" width="27%" alt="A curly-haired cat coding beneath an animated attention network" /><img src="assets/sword-cat.webp" width="42%" alt="A kitten with a sword stands guard as a much bigger armored cat comes into view." /><img src="assets/vinyl-cat.svg" width="27%" alt="A cat with headphones reading beneath a spinning vinyl record" /><br />
   <sub>my two-line fix and the entire CI pipeline behind it</sub>
 </p>
 

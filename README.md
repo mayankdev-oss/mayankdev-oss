@@ -75,9 +75,11 @@ Over at **Tekton**, I wrote the [pipeline threat model](https://github.com/tekto
 
 I’m into philosophy, geopolitics and music. If you’ve got a book that changed your mind or a song you’ve had on repeat, [send it my way](mailto:mayankjos08@gmail.com). Find me on Discord as `rural_u4ban`.
 
-[![Last played · album artwork and track details on ListenBrainz](assets/last-track.svg)](https://listenbrainz.org/user/meownk/)
+<p align="center">
+  <img src="assets/sword-cat.webp" width="324" alt="A kitten with a sword stands guard as a much bigger armored cat comes into view." /><br />
+  <sub>my two-line fix and the entire CI pipeline behind it</sub>
+</p>
 
 <p align="center">
-  <img src="assets/sword-cat.gif" width="162" alt="A kitten with a sword stands guard as a much bigger armored cat comes into view." /><br />
-  <sub>my two-line fix and the entire CI pipeline behind it</sub>
+  <a href="https://listenbrainz.org/user/meownk/"><img src="assets/last-track.svg" width="100%" alt="Last played · album artwork and track details on ListenBrainz" /></a>
 </p>

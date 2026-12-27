@@ -105,3 +105,17 @@ func TestText(t *testing.T) {
 		t.Fatal(s, size)
 	}
 }
+
+func TestCompactBar(t *testing.T) {
+	tr := track{Title: "Echo", Artist: "A · B", Album: "Up & Down"}
+	svg := render(tr, artwork{})
+	if !strings.Contains(svg, `viewBox="0 0 760 104"`) || !strings.Contains(svg, " · Up &amp; Down</tspan>") {
+		t.Fatal("missing compact bar or incorrect album credits")
+	}
+	tr.Title = "Echo (" + strings.Repeat("Live ", 25) + "Mix)"
+	tr.Album = strings.Repeat("Album", 25)
+	svg = render(tr, artwork{})
+	if !strings.Contains(svg, tr.Title) || !strings.Contains(svg, ">Echo</text>") || strings.Contains(svg, "<tspan") {
+		t.Fatal("preserve full credits in accessible title and keep visible metadata short")
+	}
+}

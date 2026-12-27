@@ -234,8 +234,8 @@ func lookup(id string, previous []byte, fetch fetcher) artwork {
 }
 
 // All dynamic strings are either XML escaped, generated locally or validated above.
-var card = template.Must(template.New("sleeve").Parse(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="196" viewBox="0 0 760 196" role="img" aria-labelledby="track">
-<title id="track">Last played · {{.Title}} · {{.Artist}}{{if .Album}} · {{.Album}}{{end}}</title>
+var card = template.Must(template.New("sleeve").Parse(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="104" viewBox="0 0 760 104" role="img" aria-labelledby="track">
+<title id="track">{{.Description}}</title>
 <defs>
  <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#252136"/><stop offset="1" stop-color="#0a0c19"/></linearGradient>
  <radialGradient id="glow" cx=".15" cy=".08" r=".91"><stop stop-color="{{.Accent}}" stop-opacity=".40"/><stop offset=".48" stop-color="{{.Accent}}" stop-opacity=".10"/><stop offset="1" stop-color="{{.Accent}}" stop-opacity="0"/></radialGradient>
@@ -243,11 +243,11 @@ var card = template.Must(template.New("sleeve").Parse(`<svg xmlns="http://www.w3
  <radialGradient id="vinyl"><stop stop-color="#0b0a12"/><stop offset=".72" stop-color="#1c1b23"/><stop offset=".94" stop-color="#090911"/><stop offset="1" stop-color="#24222a"/></radialGradient>
  <linearGradient id="gloss" x1="0" x2="1" y1=".15" y2=".85"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".50" stop-color="#fff" stop-opacity=".20"/><stop offset=".63" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <clipPath id="sleeve"><rect x="18" y="18" width="160" height="160" rx="9"/></clipPath>
- <clipPath id="lines"><rect x="246" y="54" width="492" height="132"/></clipPath>
+ <clipPath id="lines"><rect x="132" y="10" width="433" height="84"/></clipPath>
 </defs>
 <style>
  text{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
- .small{font:700 15px monospace;letter-spacing:2px}
+ .small{font:700 14px monospace;letter-spacing:1.5px}
  @keyframes spin{to{transform:rotate(360deg)}}
  .spin{transform-origin:149px 98px;animation:spin 9s linear infinite}
  @keyframes beat{from{transform:scaleY(.28)}to{transform:scaleY(1)}}
@@ -256,8 +256,9 @@ var card = template.Must(template.New("sleeve").Parse(`<svg xmlns="http://www.w3
  .eq rect:nth-child(3n){animation-delay:-.24s;animation-duration:.81s}
  @media(prefers-reduced-motion:reduce){.spin,.eq rect{animation:none}}
 </style>
-<rect x="1" y="1" width="758" height="194" rx="20" fill="url(#panel)"/>
-<rect x="1" y="1" width="758" height="194" rx="20" fill="url(#glow)" stroke="url(#edge)" stroke-width="1.5"/>
+<rect x="1" y="1" width="758" height="102" rx="14" fill="url(#panel)"/>
+<rect x="1" y="1" width="758" height="102" rx="14" fill="url(#glow)" stroke="url(#edge)" stroke-width="1.5"/>
+<g transform="translate(2 3) scale(.5)">
 <circle cx="150" cy="102" r="77" opacity=".35"/>
 <circle cx="149" cy="98" r="76" fill="url(#vinyl)" stroke="#080815" stroke-width="2"/>
 <g fill="none" stroke="#777482" stroke-width=".7" opacity=".43">
@@ -273,17 +274,18 @@ var card = template.Must(template.New("sleeve").Parse(`<svg xmlns="http://www.w3
 <path fill="{{.Accent}}" d="M85 73l47-10v49a12 10 0 1 1-7-9V80l-33 7v33a12 10 0 1 1-7-9Z"/>
 {{end}}</g>
 <rect x="18.5" y="18.5" width="159" height="159" rx="9" fill="none" stroke="#fff" opacity=".26"/>
-<g class="eq" fill="{{.Accent}}">
-<rect x="248" y="30" width="4" height="12" rx="2"/><rect x="255" y="25" width="4" height="22" rx="2"/><rect x="262" y="21" width="4" height="30" rx="2"/><rect x="269" y="27" width="4" height="18" rx="2"/><rect x="276" y="29" width="4" height="14" rx="2"/>
 </g>
-<text class="small" x="292" y="41" fill="{{.Accent}}">LAST PLAYED</text>
-{{if .ID}}<g transform="translate(590 36)"><circle r="11.5" fill="#ff334e"/><circle r="7" fill="none" stroke="white"/><path d="M-2 -4L4 0L-2 4Z" fill="white"/></g><text x="608" y="42" font-size="17" font-weight="600" fill="#fff" opacity=".86">YouTube Music</text>{{else}}<text x="730" text-anchor="end" y="42" font-size="17" fill="#fff">ListenBrainz</text>{{end}}
 <g clip-path="url(#lines)">
-<text x="246" y="89" font-size="{{.Font}}" font-weight="750" letter-spacing="-.7" fill="#fff">{{.Title}}</text>
-<text x="248" y="123" font-size="{{.ArtistFont}}" font-weight="500" fill="#f4f3f9">{{.Artist}}</text>
-<g transform="translate(259 158)" fill="none" stroke="{{.Accent}}" stroke-width="1.8"><circle r="9"/><circle r="2.2"/><path d="M-6 0a6 6 0 0 1 6-6M6 0a6 6 0 0 1-6 6"/></g>
-<text x="279" y="165" font-size="20" fill="{{.Accent}}">{{if .Album}}{{.Album}}{{else}}meownk / ListenBrainz{{end}}</text>
-</g></svg>
+ <text x="134" y="46" font-size="{{.Font}}" font-weight="730" letter-spacing="-.4" fill="#fff">{{.Title}}</text>
+ <text x="135" y="76" font-size="{{.ArtistFont}}" font-weight="500" fill="#efeef8">{{.Artist}}{{if .Album}}<tspan fill="{{.Accent}}"> · {{.Album}}</tspan>{{end}}</text>
+</g>
+<path d="M575 26v52" stroke="#fff" stroke-opacity=".15"/>
+<g class="eq" fill="{{.Accent}}">
+ <rect x="597" y="30" width="4" height="12" rx="2"/><rect x="604" y="25" width="4" height="22" rx="2"/><rect x="611" y="23" width="4" height="26" rx="2"/><rect x="618" y="27" width="4" height="18" rx="2"/><rect x="625" y="29" width="4" height="14" rx="2"/>
+</g>
+<text class="small" x="639" y="41" fill="{{.Accent}}">LAST PLAYED</text>
+{{if .ID}}<g transform="translate(610 68)"><circle r="10" fill="#ff334e"/><circle r="6.5" fill="none" stroke="white"/><path d="M-2 -4L4 0L-2 4Z" fill="white"/></g><text x="629" y="73" font-size="16" font-weight="600" fill="#fff" opacity=".88">YouTube Music</text>{{else}}<text x="666" text-anchor="middle" y="73" font-size="16" fill="#fff">ListenBrainz</text>{{end}}
+</svg>
 `))
 
 var featured = regexp.MustCompile(`(?i)^(.+?)\s+[([](?:feat\.?|ft\.?)\s+([^()\[\]]+)[)\]]$`)
@@ -330,16 +332,33 @@ func fit(s string, maxSize, minSize, width int) (string, int) {
 
 func render(t track, art artwork) string {
 	title, artist := credits(t)
-	title, font := fit(title, 37, 24, 485)
-	artist, af := fit(artist, 25, 20, 482)
-	album, _ := fit(t.Album, 20, 20, 449)
+	description := "Last played · " + title + " · " + artist
+	if t.Album != "" {
+		description += " · " + t.Album
+	}
+	// Prefer the song and artist on a compact display. The accessible title retains full credits.
+	displayTitle, font := fit(title, 28, 20, 423)
+	if strings.HasSuffix(displayTitle, "…") {
+		if short, _, found := strings.Cut(title, " ("); found && short != "" {
+			displayTitle, font = fit(short, 28, 20, 423)
+		}
+	}
+	displayArtist, af := fit(artist, 21, 17, 422)
+	album := ""
+	if t.Album != "" && !strings.EqualFold(t.Album, title) && !strings.HasSuffix(displayArtist, "…") {
+		combined, sz := fit(artist+" · "+t.Album, 20, 17, 422)
+		if !strings.HasSuffix(combined, "…") {
+			album = html.EscapeString(t.Album)
+			af = sz
+		}
+	}
 	var result strings.Builder
 	err := card.Execute(&result, struct {
 		artwork
-		ID, Title, Artist, Album string
-		Font, ArtistFont         int
-		Grooves                  []int
-	}{art, t.VideoID, title, artist, album, font, af, []int{36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72}})
+		ID, Title, Artist, Album, Description string
+		Font, ArtistFont                      int
+		Grooves                               []int
+	}{art, t.VideoID, displayTitle, displayArtist, album, html.EscapeString(description), font, af, []int{36, 39, 42, 45, 48, 51, 54, 57, 60, 63, 66, 69, 72}})
 	if err != nil {
 		panic(err)
 	}

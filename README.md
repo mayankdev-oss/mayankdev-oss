@@ -69,14 +69,16 @@ I’m curious about everything from training models to building agents, but I ke
 
 <a href="https://github.com/mayankdev-oss?tab=overview#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/skyline.svg" width="100%" alt="Contributions and active days over the last year, shown as a skyline of weekly activity" /></a>
 
+<!-- public-orgs:start -->
 <p align="center">
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Atektoncd"><img src="assets/orgs/tektoncd.svg" alt="Tekton" /></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Avolcano-sh"><img src="assets/orgs/volcano-sh.svg" alt="Volcano" /></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Awoodpecker-ci"><img src="assets/orgs/woodpecker-ci.svg" alt="Woodpecker CI" /></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3ALemovue"><img src="assets/orgs/Lemovue.svg" alt="Lemovue" /></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Agi-server"><img src="assets/orgs/gi-server.svg" alt="gi server" /></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Agehuhaldwani"><img src="assets/orgs/gehuhaldwani.svg" alt="GEHU Haldwani" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3Agi-server"><img src="assets/orgs/gi-server.svg" alt="gi server" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3Atektoncd"><img src="assets/orgs/tektoncd.svg" alt="Tekton" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3ALemovue"><img src="assets/orgs/Lemovue.svg" alt="Lemovue" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3Avolcano-sh"><img src="assets/orgs/volcano-sh.svg" alt="Volcano" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3Agehuhaldwani"><img src="assets/orgs/gehuhaldwani.svg" alt="GEHU Haldwani" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20author%3Amayankdev-oss%20is%3Apublic%20org%3Awoodpecker-ci"><img src="assets/orgs/woodpecker-ci.svg" alt="Woodpecker CI" /></a>
 </p>
+<!-- public-orgs:end -->
 
 ## away from the terminal
 

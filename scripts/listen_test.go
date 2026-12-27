@@ -8,6 +8,7 @@ import (
 	"image/png"
 	"strings"
 	"testing"
+	"time"
 )
 
 func TestRecordedTrack(t *testing.T) {
@@ -57,7 +58,7 @@ func TestCoverAndCache(t *testing.T) {
 		switch url {
 		case "https://music.youtube.com/watch?v=Abc_dEF-123":
 			return []byte(`<meta content="https://lh3.googleusercontent.com/abc123=w512" property="og:image">`), nil
-		case "https://lh3.googleusercontent.com/abc123=w360-h360-l90-rj":
+		case "https://lh3.googleusercontent.com/abc123=w180-h180-l90-rj":
 			return b.Bytes(), nil
 		default:
 			t.Fatal(url)
@@ -81,7 +82,7 @@ func TestCoverAndCache(t *testing.T) {
 		}
 		return nil, errors.New("unavailable")
 	}
-	if got := lookup("Abc_dEF-124", card, fallback); got.Kind != "thumbnail" || tries != 3 {
+	if got := lookup("Abc_dEF-124", card, fallback); got.Kind != "thumbnail" || tries != 2 {
 		t.Fatal("wrong cover or fallback order")
 	}
 	if got := lookup("", card, nil); got.URI != "" {
@@ -109,7 +110,7 @@ func TestText(t *testing.T) {
 func TestCompactBar(t *testing.T) {
 	tr := track{Title: "Echo", Artist: "A · B", Album: "Up & Down"}
 	svg := render(tr, artwork{})
-	if !strings.Contains(svg, `viewBox="0 0 760 104"`) || !strings.Contains(svg, " · Up &amp; Down</tspan>") {
+	if !strings.Contains(svg, `viewBox="0 0 900 56"`) || !strings.Contains(svg, " · Up &amp; Down</tspan>") {
 		t.Fatal("missing compact bar or incorrect album credits")
 	}
 	tr.Title = "Echo (" + strings.Repeat("Live ", 25) + "Mix)"
@@ -117,5 +118,33 @@ func TestCompactBar(t *testing.T) {
 	svg = render(tr, artwork{})
 	if !strings.Contains(svg, tr.Title) || !strings.Contains(svg, ">Echo</text>") || strings.Contains(svg, "<tspan") {
 		t.Fatal("preserve full credits in accessible title and keep visible metadata short")
+	}
+}
+func TestPlayingNow(t *testing.T) {
+	for _, state := range []string{"true", "false", "invalid"} {
+		calls := 0
+		fn := func(endpoint string, _ int64) ([]byte, error) {
+			calls++
+			if strings.HasSuffix(endpoint, "/playing-now") {
+				return []byte(`{"payload":{"playing_now":` + state + `,"listens":[{"track_metadata":{"track_name":"Current","artist_name":"A"}}]}}`), nil
+			}
+			if !strings.HasSuffix(endpoint, "/listens?count=1") {
+				t.Fatal(endpoint)
+			}
+			return []byte(`{"payload":{"listens":[{"track_metadata":{"track_name":"Recent","artist_name":"B"}}]}}`), nil
+		}
+		song, active, err := latest(fn)
+		if err != nil || active != (state == "true") || (active && (song.Title != "Current" || calls != 1)) || (!active && (song.Title != "Recent" || calls != 2)) {
+			t.Fatal(song, active, err, calls)
+		}
+		for _, mobile := range []bool{true, false} {
+			svg := player(song, artwork{Accent: "#fff"}, active, mobile, time.Date(2026, 12, 27, 12, 30, 0, 0, time.UTC))
+			if strings.Contains(svg, "18:00 IST") != active || strings.Contains(svg, "LAST PLAYED") == active || strings.Contains(svg, "438 56") != mobile {
+				t.Fatal("wrong player size or timestamp")
+			}
+			if err := xml.Unmarshal([]byte(svg), new(struct{})); err != nil {
+				t.Fatal(err)
+			}
+		}
 	}
 }

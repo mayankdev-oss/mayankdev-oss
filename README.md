@@ -65,11 +65,18 @@ I’m curious about everything from training models to building agents, but I ke
 
 **[Termix](https://github.com/mayankdev-oss/termix)** — A chat room in your terminal, built with Go, WebSockets and PostgreSQL. What happens if someone’s connection falls behind? Their [64-frame queue](https://github.com/mayankdev-oss/termix/blob/main/internal/realtime/hub.go) fills up, they disconnect, and everyone else keeps talking.
 
-## open source
+## contributions
 
-**[Kthena](https://github.com/volcano-sh/kthena/pull/2357)** got me thinking about fairness in inference queues. If two people send a request at the same time and one costs ten times as much, who goes first? I proposed factoring estimated cost into the router’s decision. I also opened a [Kubernetes controller fix](https://github.com/volcano-sh/kthena/pull/2113) for Pods whose labels change unexpectedly.
+<a href="https://github.com/mayankdev-oss?tab=overview#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/skyline.svg" width="100%" alt="Contributions and active days over the last year, shown as a skyline of weekly activity" /></a>
 
-Over at **Tekton**, I wrote the [pipeline threat model](https://github.com/tektoncd/pipeline/pull/10313), added [security checks to CI](https://github.com/tektoncd/dashboard/pull/5067) and [narrowed which secrets ChatOps can access](https://github.com/tektoncd/dashboard/pull/5071).
+<p align="center">
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Atektoncd"><img src="assets/orgs/tektoncd.svg" alt="Tekton" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Avolcano-sh"><img src="assets/orgs/volcano-sh.svg" alt="Volcano" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Awoodpecker-ci"><img src="assets/orgs/woodpecker-ci.svg" alt="Woodpecker CI" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3ALemovue"><img src="assets/orgs/Lemovue.svg" alt="Lemovue" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Agi-server"><img src="assets/orgs/gi-server.svg" alt="gi server" /></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Amayankdev-oss+org%3Agehuhaldwani"><img src="assets/orgs/gehuhaldwani.svg" alt="GEHU Haldwani" /></a>
+</p>
 
 ## away from the terminal
 
@@ -81,5 +88,8 @@ I’m into philosophy, geopolitics and music. If you’ve got a book that change
 </p>
 
 <p align="center">
-  <a href="https://listenbrainz.org/user/meownk/"><img src="assets/last-track.svg" width="100%" alt="Last played · album artwork and track details on ListenBrainz" /></a>
+  <a href="https://listenbrainz.org/user/meownk/"><picture>
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/mobile.svg" />
+    <img src="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/last-track.svg" width="100%" alt="Latest track on ListenBrainz with YouTube Music artwork" />
+  </picture></a>
 </p>

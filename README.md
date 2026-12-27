@@ -90,8 +90,8 @@ I’m into philosophy, geopolitics and music. If you’ve got a book that change
 </p>
 
 <p align="center">
-  <a href="https://listenbrainz.org/user/meownk/"><picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/mobile.svg" />
-    <img src="https://raw.githubusercontent.com/mayankdev-oss/mayankdev-oss/profile-feed/last-track.svg" width="100%" alt="Latest track on ListenBrainz with YouTube Music artwork" />
+  <a href="https://mayankdev-oss-now-playing.mike09102007.chatgpt.site/" title="Open live listening view"><picture>
+    <source media="(max-width: 640px)" srcset="https://mayankdev-oss-now-playing.mike09102007.chatgpt.site/mobile.svg" />
+    <img src="https://mayankdev-oss-now-playing.mike09102007.chatgpt.site/now.svg" width="100%" alt="Current or last track from ListenBrainz · open live view" />
   </picture></a>
 </p>

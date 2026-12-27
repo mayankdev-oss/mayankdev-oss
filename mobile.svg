@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="438" height="56" viewBox="0 0 438 56" role="img" aria-labelledby="track">
-<title id="track">Playing at 23:09 IST · Lies · Zach Bryan, Lana Del Rey · Lies (feat. Lana Del Rey)</title>
+<title id="track">Playing at 23:11 IST · Lies · Zach Bryan, Lana Del Rey · Lies (feat. Lana Del Rey)</title>
 <defs>
  <linearGradient id="panel"><stop stop-color="#20212a"/><stop offset=".6" stop-color="#15161d"/><stop offset="1" stop-color="#101119"/></linearGradient>
  <linearGradient id="glow"><stop stop-color="#e6fe85" stop-opacity=".23"/><stop offset=".5" stop-color="#e6fe85" stop-opacity=".015"/><stop offset="1" stop-color="#e6fe85" stop-opacity=".06"/></linearGradient>
@@ -29,5 +29,5 @@
 <g transform="translate(305 0)">
 <g transform="translate(0 28)"><circle r="13" fill="#fa3154"/><circle r="8" fill="none" stroke="white"/><path d="M-2.5 -4.7L5 0L-2.5 4.7Z" fill="#fff"/></g>
 <text class="small" x="23" y="23" fill="#e6fe85">PLAYING AT</text>
-<text x="23" y="43" font-size="14" font-weight="550" fill="#ececf4">23:09 IST</text>
+<text x="23" y="43" font-size="14" font-weight="550" fill="#ececf4">23:11 IST</text>
 </g></svg>

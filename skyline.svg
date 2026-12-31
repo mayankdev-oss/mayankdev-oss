@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="954" height="245" viewBox="0 0 954 245" role="img" aria-labelledby="name desc">
-<title id="name">435 contributions · 48 active days · last year</title><desc id="desc">Each tower represents a calendar week. Taller, brighter towers mean more contributions, using a square-root scale. Dark blocks are quiet weeks. 2025-12-28 to 2026-12-30.</desc>
+<title id="name">435 contributions · 48 active days · last year</title><desc id="desc">Each tower represents a calendar week. Taller, brighter towers mean more contributions, using a square-root scale. Dark blocks are quiet weeks. 2025-12-28 to 2026-12-31.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e21"/><stop offset=".43" stop-color="#171b42"/><stop offset=".78" stop-color="#423878"/><stop offset=".78" stop-color="#182044"/><stop offset="1" stop-color="#0b1226"/></linearGradient>
  <radialGradient id="haze"><stop stop-color="#a97af4" stop-opacity=".48"/><stop offset="1" stop-color="#7357da" stop-opacity="0"/></radialGradient>

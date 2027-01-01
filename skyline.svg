@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="954" height="245" viewBox="0 0 954 245" role="img" aria-labelledby="name desc">
-<title id="name">471 contributions · 50 active days · last year</title><desc id="desc">Each tower represents a calendar week. Taller, brighter towers mean more contributions, using a square-root scale. Dark blocks are quiet weeks. 2025-12-28 to 2027-01-01.</desc>
+<title id="name">493 contributions · 50 active days · last year</title><desc id="desc">Each tower represents a calendar week. Taller, brighter towers mean more contributions, using a square-root scale. Dark blocks are quiet weeks. 2025-12-28 to 2027-01-01.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080e21"/><stop offset=".43" stop-color="#171b42"/><stop offset=".78" stop-color="#423878"/><stop offset=".78" stop-color="#182044"/><stop offset="1" stop-color="#0b1226"/></linearGradient>
  <radialGradient id="haze"><stop stop-color="#a97af4" stop-opacity=".48"/><stop offset="1" stop-color="#7357da" stop-opacity="0"/></radialGradient>
@@ -288,25 +288,25 @@
 <g><title>Week of 2026-01-25 · 0 contributions</title><rect x="95" y="183" width="14" height="6" fill="#38416a" />
 <rect x="95" y="183" width="14" height="3" fill="#505780" />
 </g>
-<g><title>Week of 2026-02-01 · 15 contributions</title><rect x="112" y="138" width="14" height="51" fill="url(#tower)" />
-<rect x="112" y="138" width="14" height="3" fill="#72cfff" />
-<rect x="113" y="141" width="2" height="48" fill="#72cfff" opacity=".36"/>
-<rect x="118" y="130" width="2" height="8" fill="#778db9" />
-<rect x="117" y="127" width="4" height="3" fill="#ffacc8" class="glow"/>
-<rect x="117" y="145" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="122" y="145" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="117" y="151" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="122" y="151" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="117" y="157" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="122" y="157" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="117" y="163" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="122" y="163" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="117" y="169" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="122" y="169" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="117" y="175" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="122" y="175" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="117" y="181" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="122" y="181" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<g><title>Week of 2026-02-01 · 15 contributions</title><rect x="112" y="140" width="14" height="49" fill="url(#tower)" />
+<rect x="112" y="140" width="14" height="3" fill="#72cfff" />
+<rect x="113" y="143" width="2" height="46" fill="#72cfff" opacity=".36"/>
+<rect x="118" y="132" width="2" height="8" fill="#778db9" />
+<rect x="117" y="129" width="4" height="3" fill="#ffacc8" class="glow"/>
+<rect x="117" y="147" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="122" y="147" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="117" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="122" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="117" y="159" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="122" y="159" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="117" y="165" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="122" y="165" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="117" y="171" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="122" y="171" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="117" y="177" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="122" y="177" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="117" y="183" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="122" y="183" width="2" height="3" fill="#72cfff" opacity=".28"/>
 <rect x="114" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
 <rect x="113" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
 <rect x="114" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
@@ -334,22 +334,19 @@
 <g><title>Week of 2026-03-01 · 0 contributions</title><rect x="180" y="183" width="14" height="6" fill="#38416a" />
 <rect x="180" y="183" width="14" height="3" fill="#505780" />
 </g>
-<g><title>Week of 2026-03-08 · 3 contributions</title><rect x="197" y="154" width="14" height="35" fill="url(#tower)" />
-<rect x="197" y="154" width="14" height="3" fill="#aca1ff" />
-<rect x="198" y="157" width="2" height="32" fill="#aca1ff" opacity=".36"/>
-<rect x="202" y="161" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="207" y="161" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="202" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="207" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="202" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="207" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="202" y="179" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="207" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="202" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="207" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<g><title>Week of 2026-03-08 · 3 contributions</title><rect x="197" y="155" width="14" height="34" fill="url(#tower)" />
+<rect x="197" y="155" width="14" height="3" fill="#aca1ff" />
+<rect x="198" y="158" width="2" height="31" fill="#aca1ff" opacity=".36"/>
+<rect x="202" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="207" y="162" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="202" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="207" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="202" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="207" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="202" y="180" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="207" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="200" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
 <rect x="198" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="200" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
 <g><title>Week of 2026-03-15 · 0 contributions</title><rect x="214" y="183" width="14" height="6" fill="#38416a" />
 <rect x="214" y="183" width="14" height="3" fill="#505780" />
@@ -390,79 +387,79 @@
 <g><title>Week of 2026-06-07 · 0 contributions</title><rect x="418" y="183" width="14" height="6" fill="#38416a" />
 <rect x="418" y="183" width="14" height="3" fill="#505780" />
 </g>
-<g><title>Week of 2026-06-14 · 23 contributions</title><rect x="435" y="132" width="14" height="57" fill="url(#tower)" />
-<rect x="435" y="132" width="14" height="3" fill="#80fbe0" />
-<rect x="436" y="135" width="2" height="54" fill="#80fbe0" opacity=".36"/>
-<rect x="441" y="124" width="2" height="8" fill="#778db9" />
-<rect x="440" y="121" width="4" height="3" fill="#ffacc8" class="glow"/>
-<rect x="440" y="139" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="139" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="440" y="145" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="145" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="440" y="151" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="151" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="440" y="157" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="157" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="440" y="163" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="163" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="440" y="169" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="169" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="440" y="175" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="445" y="175" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="440" y="181" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="445" y="181" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="438" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
-<rect x="436" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
-<rect x="433" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
-<rect x="437" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
+<g><title>Week of 2026-06-14 · 23 contributions</title><rect x="435" y="134" width="14" height="55" fill="url(#tower)" />
+<rect x="435" y="134" width="14" height="3" fill="#80fbe0" />
+<rect x="436" y="137" width="2" height="52" fill="#80fbe0" opacity=".36"/>
+<rect x="441" y="126" width="2" height="8" fill="#778db9" />
+<rect x="440" y="123" width="4" height="3" fill="#ffacc8" class="glow"/>
+<rect x="440" y="141" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="141" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="147" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="147" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="153" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="445" y="153" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="159" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="159" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="165" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="165" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="171" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="171" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="177" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="445" y="177" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="440" y="183" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="445" y="183" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="433" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
+<rect x="435" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
+<rect x="437" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
+<rect x="438" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
 </g>
-<g><title>Week of 2026-06-21 · 6 contributions</title><rect x="452" y="149" width="14" height="40" fill="url(#tower)" />
-<rect x="452" y="149" width="14" height="3" fill="#aca1ff" />
-<rect x="453" y="152" width="2" height="37" fill="#aca1ff" opacity=".36"/>
-<rect x="457" y="156" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="462" y="156" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="457" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="462" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="457" y="168" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="462" y="168" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="457" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="462" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="457" y="180" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="462" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="452" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<g><title>Week of 2026-06-21 · 6 contributions</title><rect x="452" y="150" width="14" height="39" fill="url(#tower)" />
+<rect x="452" y="150" width="14" height="3" fill="#aca1ff" />
+<rect x="453" y="153" width="2" height="36" fill="#aca1ff" opacity=".36"/>
+<rect x="457" y="157" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="462" y="157" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="457" y="163" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="462" y="163" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="457" y="169" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="462" y="169" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="457" y="175" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="462" y="175" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="457" y="181" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="462" y="181" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="454" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
 <rect x="450" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="450" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<rect x="452" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
 <g><title>Week of 2026-06-28 · 5 contributions</title><rect x="469" y="151" width="14" height="38" fill="url(#tower)" />
 <rect x="469" y="151" width="14" height="3" fill="#aca1ff" />
 <rect x="470" y="154" width="2" height="35" fill="#aca1ff" opacity=".36"/>
 <rect x="474" y="158" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="479" y="158" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="474" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="479" y="158" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="474" y="164" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="479" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="474" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="479" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="479" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="474" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="479" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="474" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="474" y="182" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="479" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="468" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="468" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="471" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 <rect x="469" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
 <g><title>Week of 2026-07-05 · 1 contributions</title><rect x="486" y="160" width="14" height="29" fill="url(#tower)" />
 <rect x="486" y="160" width="14" height="3" fill="#aca1ff" />
 <rect x="487" y="163" width="2" height="26" fill="#aca1ff" opacity=".36"/>
-<rect x="491" y="167" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="491" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="496" y="167" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="491" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="496" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="491" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="496" y="179" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="496" y="173" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="491" y="179" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="496" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="491" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="496" y="185" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="487" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="486" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="496" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="485" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="487" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 </g>
 <g><title>Week of 2026-07-12 · 0 contributions</title><rect x="503" y="183" width="14" height="6" fill="#38416a" />
 <rect x="503" y="183" width="14" height="3" fill="#505780" />
@@ -479,40 +476,40 @@
 <g><title>Week of 2026-08-09 · 0 contributions</title><rect x="571" y="183" width="14" height="6" fill="#38416a" />
 <rect x="571" y="183" width="14" height="3" fill="#505780" />
 </g>
-<g><title>Week of 2026-08-16 · 8 contributions</title><rect x="588" y="146" width="14" height="43" fill="url(#tower)" />
-<rect x="588" y="146" width="14" height="3" fill="#72cfff" />
-<rect x="589" y="149" width="2" height="40" fill="#72cfff" opacity=".36"/>
-<rect x="593" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="593" y="159" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="159" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="593" y="165" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="165" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="593" y="171" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="171" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="593" y="177" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="177" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="593" y="183" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="598" y="183" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="590" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
-<rect x="587" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
-<rect x="590" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
+<g><title>Week of 2026-08-16 · 8 contributions</title><rect x="588" y="147" width="14" height="42" fill="url(#tower)" />
+<rect x="588" y="147" width="14" height="3" fill="#72cfff" />
+<rect x="589" y="150" width="2" height="39" fill="#72cfff" opacity=".36"/>
+<rect x="593" y="154" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="598" y="154" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="593" y="160" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="598" y="160" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="593" y="166" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="598" y="166" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="593" y="172" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="598" y="172" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="593" y="178" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="598" y="178" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="593" y="184" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="598" y="184" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="587" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
+<rect x="589" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
+<rect x="587" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-08-23 · 4 contributions</title><rect x="605" y="152" width="14" height="37" fill="url(#tower)" />
-<rect x="605" y="152" width="14" height="3" fill="#aca1ff" />
-<rect x="606" y="155" width="2" height="34" fill="#aca1ff" opacity=".36"/>
-<rect x="610" y="159" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="615" y="159" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="610" y="165" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="615" y="165" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="610" y="171" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="615" y="171" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="610" y="177" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="615" y="177" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="610" y="183" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="615" y="183" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<g><title>Week of 2026-08-23 · 4 contributions</title><rect x="605" y="153" width="14" height="36" fill="url(#tower)" />
+<rect x="605" y="153" width="14" height="3" fill="#aca1ff" />
+<rect x="606" y="156" width="2" height="33" fill="#aca1ff" opacity=".36"/>
+<rect x="610" y="160" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="615" y="160" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="610" y="166" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="615" y="166" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="610" y="172" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="615" y="172" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="610" y="178" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="615" y="178" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="610" y="184" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="615" y="184" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="606" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="606" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="607" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 <rect x="607" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
 <g><title>Week of 2026-08-30 · 5 contributions</title><rect x="622" y="151" width="14" height="38" fill="url(#tower)" />
@@ -520,51 +517,48 @@
 <rect x="623" y="154" width="2" height="35" fill="#aca1ff" opacity=".36"/>
 <rect x="627" y="158" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="632" y="158" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="627" y="164" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="632" y="164" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="627" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="632" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="627" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="632" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="627" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="632" y="176" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="627" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="627" y="176" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="632" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="627" y="182" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="632" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="624" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="625" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="620" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<rect x="620" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="624" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="624" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-09-06 · 4 contributions</title><rect x="639" y="152" width="14" height="37" fill="url(#tower)" />
-<rect x="639" y="152" width="14" height="3" fill="#aca1ff" />
-<rect x="640" y="155" width="2" height="34" fill="#aca1ff" opacity=".36"/>
-<rect x="644" y="159" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="649" y="159" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="644" y="165" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="649" y="165" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="644" y="171" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="649" y="171" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="644" y="177" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="649" y="177" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="644" y="183" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="649" y="183" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="641" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<g><title>Week of 2026-09-06 · 4 contributions</title><rect x="639" y="153" width="14" height="36" fill="url(#tower)" />
+<rect x="639" y="153" width="14" height="3" fill="#aca1ff" />
+<rect x="640" y="156" width="2" height="33" fill="#aca1ff" opacity=".36"/>
+<rect x="644" y="160" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="649" y="160" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="644" y="166" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="649" y="166" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="644" y="172" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="649" y="172" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="644" y="178" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="649" y="178" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="644" y="184" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="649" y="184" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="640" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
 <rect x="642" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="641" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<rect x="638" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-09-13 · 3 contributions</title><rect x="656" y="154" width="14" height="35" fill="url(#tower)" />
-<rect x="656" y="154" width="14" height="3" fill="#aca1ff" />
-<rect x="657" y="157" width="2" height="32" fill="#aca1ff" opacity=".36"/>
-<rect x="661" y="161" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="666" y="161" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="661" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="666" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="661" y="173" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="666" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="661" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="666" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="661" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="666" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="655" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="655" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="656" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<g><title>Week of 2026-09-13 · 3 contributions</title><rect x="656" y="155" width="14" height="34" fill="url(#tower)" />
+<rect x="656" y="155" width="14" height="3" fill="#aca1ff" />
+<rect x="657" y="158" width="2" height="31" fill="#aca1ff" opacity=".36"/>
+<rect x="661" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="666" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="661" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="666" y="168" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="661" y="174" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="666" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="661" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="666" y="180" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="657" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="659" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 </g>
 <g><title>Week of 2026-09-20 · 0 contributions</title><rect x="673" y="183" width="14" height="6" fill="#38416a" />
 <rect x="673" y="183" width="14" height="3" fill="#505780" />
@@ -575,66 +569,61 @@
 <g><title>Week of 2026-10-04 · 2 contributions</title><rect x="707" y="157" width="14" height="32" fill="url(#tower)" />
 <rect x="707" y="157" width="14" height="3" fill="#aca1ff" />
 <rect x="708" y="160" width="2" height="29" fill="#aca1ff" opacity=".36"/>
-<rect x="712" y="164" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="712" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="717" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="712" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="717" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="712" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="717" y="176" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="712" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="717" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="712" y="176" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="717" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="712" y="182" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="717" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="705" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="707" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="710" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 </g>
 <g><title>Week of 2026-10-11 · 2 contributions</title><rect x="724" y="157" width="14" height="32" fill="url(#tower)" />
 <rect x="724" y="157" width="14" height="3" fill="#aca1ff" />
 <rect x="725" y="160" width="2" height="29" fill="#aca1ff" opacity=".36"/>
 <rect x="729" y="164" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="734" y="164" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="729" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="734" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="729" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="729" y="170" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="734" y="170" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="729" y="176" width="2" height="3" fill="#aca1ff" opacity=".28"/>
 <rect x="734" y="176" width="2" height="3" fill="#aca1ff" opacity=".97"/>
 <rect x="729" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="734" y="182" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="722" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="724" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="734" y="182" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="724" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="723" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 </g>
-<g><title>Week of 2026-10-18 · 3 contributions</title><rect x="741" y="154" width="14" height="35" fill="url(#tower)" />
-<rect x="741" y="154" width="14" height="3" fill="#aca1ff" />
-<rect x="742" y="157" width="2" height="32" fill="#aca1ff" opacity=".36"/>
-<rect x="746" y="161" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="751" y="161" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="746" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="751" y="167" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="746" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="751" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="746" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="751" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="746" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="751" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="743" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="741" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="744" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<g><title>Week of 2026-10-18 · 3 contributions</title><rect x="741" y="155" width="14" height="34" fill="url(#tower)" />
+<rect x="741" y="155" width="14" height="3" fill="#aca1ff" />
+<rect x="742" y="158" width="2" height="31" fill="#aca1ff" opacity=".36"/>
+<rect x="746" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="751" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="746" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="751" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="746" y="174" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="751" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="746" y="180" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="751" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="741" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="739" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
 </g>
-<g><title>Week of 2026-10-25 · 7 contributions</title><rect x="758" y="147" width="14" height="42" fill="url(#tower)" />
-<rect x="758" y="147" width="14" height="3" fill="#72cfff" />
-<rect x="759" y="150" width="2" height="39" fill="#72cfff" opacity=".36"/>
-<rect x="763" y="154" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="768" y="154" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="763" y="160" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="768" y="160" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="763" y="166" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="768" y="166" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="763" y="172" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="768" y="172" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="763" y="178" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="768" y="178" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="763" y="184" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="768" y="184" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<g><title>Week of 2026-10-25 · 7 contributions</title><rect x="758" y="149" width="14" height="40" fill="url(#tower)" />
+<rect x="758" y="149" width="14" height="3" fill="#72cfff" />
+<rect x="759" y="152" width="2" height="37" fill="#72cfff" opacity=".36"/>
+<rect x="763" y="156" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="768" y="156" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="763" y="162" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="768" y="162" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="763" y="168" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="768" y="168" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="763" y="174" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="768" y="174" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="763" y="180" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="768" y="180" width="2" height="3" fill="#72cfff" opacity=".28"/>
 <rect x="758" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
 <rect x="759" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
-<rect x="758" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
+<rect x="756" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
 </g>
 <g><title>Week of 2026-11-01 · 0 contributions</title><rect x="775" y="183" width="14" height="6" fill="#38416a" />
 <rect x="775" y="183" width="14" height="3" fill="#505780" />
@@ -645,134 +634,129 @@
 <g><title>Week of 2026-11-15 · 0 contributions</title><rect x="809" y="183" width="14" height="6" fill="#38416a" />
 <rect x="809" y="183" width="14" height="3" fill="#505780" />
 </g>
-<g><title>Week of 2026-11-22 · 15 contributions</title><rect x="826" y="138" width="14" height="51" fill="url(#tower)" />
-<rect x="826" y="138" width="14" height="3" fill="#72cfff" />
-<rect x="827" y="141" width="2" height="48" fill="#72cfff" opacity=".36"/>
-<rect x="832" y="130" width="2" height="8" fill="#778db9" />
-<rect x="831" y="127" width="4" height="3" fill="#ffacc8" class="glow"/>
-<rect x="831" y="145" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="145" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="831" y="151" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="151" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="831" y="157" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="157" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="831" y="163" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="163" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="831" y="169" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="169" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="831" y="175" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="836" y="175" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="831" y="181" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="836" y="181" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="827" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
-<rect x="824" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
-<rect x="829" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
+<g><title>Week of 2026-11-22 · 15 contributions</title><rect x="826" y="140" width="14" height="49" fill="url(#tower)" />
+<rect x="826" y="140" width="14" height="3" fill="#72cfff" />
+<rect x="827" y="143" width="2" height="46" fill="#72cfff" opacity=".36"/>
+<rect x="832" y="132" width="2" height="8" fill="#778db9" />
+<rect x="831" y="129" width="4" height="3" fill="#ffacc8" class="glow"/>
+<rect x="831" y="147" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="147" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="831" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="153" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="831" y="159" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="159" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="831" y="165" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="836" y="165" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="831" y="171" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="171" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="831" y="177" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="177" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="831" y="183" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="836" y="183" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="824" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
+<rect x="829" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
+<rect x="825" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-11-29 · 4 contributions</title><rect x="843" y="152" width="14" height="37" fill="url(#tower)" />
-<rect x="843" y="152" width="14" height="3" fill="#aca1ff" />
-<rect x="844" y="155" width="2" height="34" fill="#aca1ff" opacity=".36"/>
-<rect x="848" y="159" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="853" y="159" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="848" y="165" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="853" y="165" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="848" y="171" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="853" y="171" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="848" y="177" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="853" y="177" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="848" y="183" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="853" y="183" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="842" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
-<rect x="845" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="843" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
+<g><title>Week of 2026-11-29 · 4 contributions</title><rect x="843" y="153" width="14" height="36" fill="url(#tower)" />
+<rect x="843" y="153" width="14" height="3" fill="#aca1ff" />
+<rect x="844" y="156" width="2" height="33" fill="#aca1ff" opacity=".36"/>
+<rect x="848" y="160" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="853" y="160" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="848" y="166" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="853" y="166" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="848" y="172" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="853" y="172" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="848" y="178" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="853" y="178" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="848" y="184" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="853" y="184" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="846" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<rect x="844" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
+<rect x="844" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-12-06 · 16 contributions</title><rect x="860" y="138" width="14" height="51" fill="url(#tower)" />
-<rect x="860" y="138" width="14" height="3" fill="#72cfff" />
-<rect x="861" y="141" width="2" height="48" fill="#72cfff" opacity=".36"/>
-<rect x="866" y="130" width="2" height="8" fill="#778db9" />
-<rect x="865" y="127" width="4" height="3" fill="#ffacc8" class="glow"/>
-<rect x="865" y="145" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="870" y="145" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="865" y="151" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="870" y="151" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="865" y="157" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="870" y="157" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="865" y="163" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="870" y="163" width="2" height="3" fill="#72cfff" opacity=".28"/>
-<rect x="865" y="169" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="870" y="169" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="865" y="175" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="870" y="175" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="865" y="181" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="870" y="181" width="2" height="3" fill="#72cfff" opacity=".97"/>
-<rect x="861" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
-<rect x="863" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
-<rect x="859" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
+<g><title>Week of 2026-12-06 · 16 contributions</title><rect x="860" y="139" width="14" height="50" fill="url(#tower)" />
+<rect x="860" y="139" width="14" height="3" fill="#72cfff" />
+<rect x="861" y="142" width="2" height="47" fill="#72cfff" opacity=".36"/>
+<rect x="866" y="131" width="2" height="8" fill="#778db9" />
+<rect x="865" y="128" width="4" height="3" fill="#ffacc8" class="glow"/>
+<rect x="865" y="146" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="870" y="146" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="152" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="870" y="152" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="158" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="870" y="158" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="164" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="870" y="164" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="170" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="870" y="170" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="176" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="870" y="176" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="865" y="182" width="2" height="3" fill="#72cfff" opacity=".97"/>
+<rect x="870" y="182" width="2" height="3" fill="#72cfff" opacity=".28"/>
+<rect x="862" y="192" width="10" height="2" fill="#72cfff" opacity="0.49"/>
+<rect x="859" y="196" width="9" height="2" fill="#72cfff" opacity="0.40"/>
+<rect x="858" y="200" width="8" height="2" fill="#72cfff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-12-13 · 3 contributions</title><rect x="877" y="154" width="14" height="35" fill="url(#tower)" />
-<rect x="877" y="154" width="14" height="3" fill="#aca1ff" />
-<rect x="878" y="157" width="2" height="32" fill="#aca1ff" opacity=".36"/>
-<rect x="882" y="161" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="887" y="161" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="882" y="167" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="887" y="167" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="882" y="173" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="887" y="173" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="882" y="179" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="887" y="179" width="2" height="3" fill="#aca1ff" opacity=".28"/>
-<rect x="882" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="887" y="185" width="2" height="3" fill="#aca1ff" opacity=".97"/>
-<rect x="877" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
+<g><title>Week of 2026-12-13 · 3 contributions</title><rect x="877" y="155" width="14" height="34" fill="url(#tower)" />
+<rect x="877" y="155" width="14" height="3" fill="#aca1ff" />
+<rect x="878" y="158" width="2" height="31" fill="#aca1ff" opacity=".36"/>
+<rect x="882" y="162" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="887" y="162" width="2" height="3" fill="#aca1ff" opacity=".28"/>
+<rect x="882" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="887" y="168" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="882" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="887" y="174" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="882" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="887" y="180" width="2" height="3" fill="#aca1ff" opacity=".97"/>
+<rect x="878" y="192" width="10" height="2" fill="#aca1ff" opacity="0.49"/>
 <rect x="880" y="196" width="9" height="2" fill="#aca1ff" opacity="0.40"/>
-<rect x="876" y="200" width="8" height="2" fill="#aca1ff" opacity="0.31"/>
 </g>
-<g><title>Week of 2026-12-20 · 156 contributions</title><rect x="894" y="75" width="14" height="114" fill="url(#tower)" />
-<rect x="894" y="75" width="14" height="3" fill="#80fbe0" />
-<rect x="895" y="78" width="2" height="111" fill="#80fbe0" opacity=".36"/>
-<rect x="900" y="67" width="2" height="8" fill="#778db9" />
-<rect x="899" y="64" width="4" height="3" fill="#ffacc8" class="glow"/>
-<rect x="899" y="82" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="82" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="88" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="88" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="94" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="94" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="100" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="904" y="100" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="106" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="106" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="112" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="112" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="118" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="118" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="124" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="124" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="130" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="130" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="136" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="904" y="136" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="142" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="142" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="148" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="148" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="154" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="904" y="154" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="160" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="160" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="166" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="166" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="899" y="172" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="172" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="178" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="178" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="899" y="184" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="904" y="184" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="892" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
-<rect x="893" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
-<rect x="895" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
-<rect x="894" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
+<g><title>Week of 2026-12-20 · 156 contributions</title><rect x="894" y="80" width="14" height="109" fill="url(#tower)" />
+<rect x="894" y="80" width="14" height="3" fill="#80fbe0" />
+<rect x="895" y="83" width="2" height="106" fill="#80fbe0" opacity=".36"/>
+<rect x="900" y="72" width="2" height="8" fill="#778db9" />
+<rect x="899" y="69" width="4" height="3" fill="#ffacc8" class="glow"/>
+<rect x="899" y="87" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="904" y="87" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="93" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="93" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="99" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="904" y="99" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="105" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="105" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="111" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="904" y="111" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="117" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="117" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="123" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="123" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="129" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="129" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="135" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="135" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="141" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="141" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="147" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="904" y="147" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="153" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="153" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="159" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="159" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="899" y="165" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="165" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="171" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="171" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="177" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="904" y="177" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="899" y="183" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="904" y="183" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="896" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
+<rect x="896" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
+<rect x="893" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
+<rect x="895" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
 <rect x="892" y="208" width="6" height="2" fill="#80fbe0" opacity="0.13"/>
 </g>
-<g><title>Week of 2026-12-27 · 184 contributions</title><rect x="911" y="67" width="14" height="122" fill="url(#tower)" />
+<g><title>Week of 2026-12-27 · 206 contributions</title><rect x="911" y="67" width="14" height="122" fill="url(#tower)" />
 <rect x="911" y="67" width="14" height="3" fill="#80fbe0" />
 <rect x="912" y="70" width="2" height="119" fill="#80fbe0" opacity=".36"/>
 <rect x="917" y="59" width="2" height="8" fill="#778db9" />
@@ -781,22 +765,22 @@
 <rect x="921" y="74" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="80" width="2" height="3" fill="#80fbe0" opacity=".28"/>
 <rect x="921" y="80" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="916" y="86" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="916" y="86" width="2" height="3" fill="#80fbe0" opacity=".28"/>
 <rect x="921" y="86" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="92" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="92" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="98" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="98" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="104" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="104" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="916" y="110" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="921" y="104" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="916" y="110" width="2" height="3" fill="#80fbe0" opacity=".28"/>
 <rect x="921" y="110" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="116" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="116" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="921" y="116" width="2" height="3" fill="#80fbe0" opacity=".28"/>
 <rect x="916" y="122" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="122" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="921" y="122" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="128" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="921" y="128" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="921" y="128" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="134" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="134" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="140" width="2" height="3" fill="#80fbe0" opacity=".97"/>
@@ -804,21 +788,21 @@
 <rect x="916" y="146" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="146" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="152" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="152" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="916" y="158" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="921" y="152" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="916" y="158" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="158" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="164" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="164" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="921" y="164" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="916" y="170" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="170" width="2" height="3" fill="#80fbe0" opacity=".28"/>
-<rect x="916" y="176" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="921" y="176" width="2" height="3" fill="#80fbe0" opacity=".97"/>
+<rect x="916" y="176" width="2" height="3" fill="#80fbe0" opacity=".28"/>
+<rect x="921" y="176" width="2" height="3" fill="#80fbe0" opacity=".28"/>
 <rect x="916" y="182" width="2" height="3" fill="#80fbe0" opacity=".97"/>
 <rect x="921" y="182" width="2" height="3" fill="#80fbe0" opacity=".97"/>
-<rect x="909" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
-<rect x="910" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
-<rect x="912" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
-<rect x="909" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
-<rect x="909" y="208" width="6" height="2" fill="#80fbe0" opacity="0.13"/>
+<rect x="912" y="192" width="10" height="2" fill="#80fbe0" opacity="0.49"/>
+<rect x="914" y="196" width="9" height="2" fill="#80fbe0" opacity="0.40"/>
+<rect x="911" y="200" width="8" height="2" fill="#80fbe0" opacity="0.31"/>
+<rect x="912" y="204" width="7" height="2" fill="#80fbe0" opacity="0.22"/>
+<rect x="910" y="208" width="6" height="2" fill="#80fbe0" opacity="0.13"/>
 </g>
-</g><path d="M0 190h954" stroke="#86c1ff" opacity=".34"/><text x="37" y="229" fill="#c0cee8" font-size="16">Jan</text><text x="112" y="229" fill="#c0cee8" font-size="16">Feb</text><text x="180" y="229" fill="#c0cee8" font-size="16">Mar</text><text x="255" y="229" fill="#c0cee8" font-size="16">Apr</text><text x="328" y="229" fill="#c0cee8" font-size="16">May</text><text x="403" y="229" fill="#c0cee8" font-size="16">Jun</text><text x="476" y="229" fill="#c0cee8" font-size="16">Jul</text><text x="552" y="229" fill="#c0cee8" font-size="16">Aug</text><text x="627" y="229" fill="#c0cee8" font-size="16">Sep</text><text x="700" y="229" fill="#c0cee8" font-size="16">Oct</text><text x="775" y="229" fill="#c0cee8" font-size="16">Nov</text><text x="848" y="229" fill="#c0cee8" font-size="16">Dec</text><text x="906" y="229" fill="#c0cee8" font-size="16">Jan</text><text x="30" y="55" font-size="38" font-weight="750" fill="#fff">471</text><text x="30" y="79" class="label">CONTRIBUTIONS</text><text x="229" y="55" font-size="38" font-weight="750" fill="#81f6d9">50</text><text x="229" y="79" class="label">ACTIVE DAYS</text><path d="M194 28v50" stroke="#697dac" opacity=".55"/><text class="label" x="919" y="24" text-anchor="end">PAST YEAR</text><text x="919" y="43" font-size="14" text-anchor="end" fill="#afbfdd">one tower per week</text></g><rect x="1" y="1" width="952" height="243" rx="17" stroke="#506392" stroke-opacity=".6" fill="none"/></svg>
+</g><path d="M0 190h954" stroke="#86c1ff" opacity=".34"/><text x="37" y="229" fill="#c0cee8" font-size="16">Jan</text><text x="112" y="229" fill="#c0cee8" font-size="16">Feb</text><text x="180" y="229" fill="#c0cee8" font-size="16">Mar</text><text x="255" y="229" fill="#c0cee8" font-size="16">Apr</text><text x="328" y="229" fill="#c0cee8" font-size="16">May</text><text x="403" y="229" fill="#c0cee8" font-size="16">Jun</text><text x="476" y="229" fill="#c0cee8" font-size="16">Jul</text><text x="552" y="229" fill="#c0cee8" font-size="16">Aug</text><text x="627" y="229" fill="#c0cee8" font-size="16">Sep</text><text x="700" y="229" fill="#c0cee8" font-size="16">Oct</text><text x="775" y="229" fill="#c0cee8" font-size="16">Nov</text><text x="848" y="229" fill="#c0cee8" font-size="16">Dec</text><text x="906" y="229" fill="#c0cee8" font-size="16">Jan</text><text x="30" y="55" font-size="38" font-weight="750" fill="#fff">493</text><text x="30" y="79" class="label">CONTRIBUTIONS</text><text x="229" y="55" font-size="38" font-weight="750" fill="#81f6d9">50</text><text x="229" y="79" class="label">ACTIVE DAYS</text><path d="M194 28v50" stroke="#697dac" opacity=".55"/><text class="label" x="919" y="24" text-anchor="end">PAST YEAR</text><text x="919" y="43" font-size="14" text-anchor="end" fill="#afbfdd">one tower per week</text></g><rect x="1" y="1" width="952" height="243" rx="17" stroke="#506392" stroke-opacity=".6" fill="none"/></svg>
